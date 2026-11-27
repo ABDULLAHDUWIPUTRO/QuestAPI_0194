@@ -7,12 +7,9 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.example.questapi_0194.modeldata.DataSiswa
 import com.example.questapi_0194.ui.theme.QuestAPI_0194Theme
+import com.example.questapi_0194.uicontroller.DataSiswaApp
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -21,7 +18,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             QuestAPI_0194Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    DataSiswaaApp(
+                    DataSiswaApp(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
