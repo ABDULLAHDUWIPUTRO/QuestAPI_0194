@@ -1,3 +1,5 @@
+<img width="1080" height="2160" alt="Screenshot_20261204_195046" src="https://github.com/user-attachments/assets/d73b46a0-ef58-4905-9541-9d7f4e531912" />
+<img width="1080" height="2160" alt="Screenshot_20261204_195046" src="https://github.com/user-attachments/assets/54c7364c-8442-483e-8f01-72aeda939b72" />
 <img width="1080" height="2160" alt="Screenshot_20261204_194951" src="https://github.com/user-attachments/assets/9b04c673-c11f-40c1-a696-a5d70ad9400b" />
 <img width="1080" height="2160" alt="Screenshot_20261127_201807" src="https://github.com/user-attachments/assets/c9519863-434e-49b1-b32b-3581675e1e7a" />
 <img width="1080" height="2160" alt="Screenshot_20261127_201839" src="https://github.com/user-attachments/assets/6d4583f4-052a-44af-bd7d-063c32d8394c" />
@@ -21,7 +23,8 @@
 ## Update
 ![Update - form edit] <img width="1080" height="2160" alt="Screenshot_20261204_195035" src="https://github.com/user-attachments/assets/822d9a98-ea16-46e8-bf21-a185c01652e1"/>
 
-![Update - hasil di Home] 
+![Update - hasil di Home] <img width="1080" height="2160" alt="Screenshot_20261204_195046" src="https://github.com/user-attachments/assets/b66ac0fd-8a39-46f2-9356-4bd44c160f60"/>
+
 
 ## Delete
 ![Delete - dialog konfirmasi](screenshots/07-delete-dialog.png)
