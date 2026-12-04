@@ -19,8 +19,9 @@
 
 
 ## Update
-![Update - form edit](screenshots/05-update-form-edit.png)
-![Update - hasil di Home](screenshots/06-update-hasil-home.png)
+![Update - form edit] <img width="1080" height="2160" alt="Screenshot_20261204_195035" src="https://github.com/user-attachments/assets/822d9a98-ea16-46e8-bf21-a185c01652e1"/>
+
+![Update - hasil di Home] 
 
 ## Delete
 ![Delete - dialog konfirmasi](screenshots/07-delete-dialog.png)
