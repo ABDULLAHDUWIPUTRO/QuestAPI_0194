@@ -2,3 +2,23 @@
 <img width="1080" height="2160" alt="Screenshot_20261127_201839" src="https://github.com/user-attachments/assets/6d4583f4-052a-44af-bd7d-063c32d8394c" />
 <img width="1080" height="2160" alt="Screenshot_20261127_201829" src="https://github.com/user-attachments/assets/4adf7618-23e4-4340-a216-b036567341d0" />
 <img width="1080" height="2160" alt="Screenshot_20261127_201757" src="https://github.com/user-attachments/assets/406030b9-0f86-4b9b-a615-d939cd9fe916" />
+
+
+# Pertemuan 12
+
+## Create
+![Create - form terisi](<img width="1080" height="2160" alt="Screenshot_20261204_194751" src="https://github.com/user-attachments/assets/1443c9f5-601f-4394-89b3-2b7377158cf2" />
+)
+![Create - hasil di Home](screenshots/02-create-hasil-home.png)
+
+## Read
+![Read - daftar siswa](screenshots/03-read-home.png)
+![Read - detail siswa](screenshots/04-read-detail.png)
+
+## Update
+![Update - form edit](screenshots/05-update-form-edit.png)
+![Update - hasil di Home](screenshots/06-update-hasil-home.png)
+
+## Delete
+![Delete - dialog konfirmasi](screenshots/07-delete-dialog.png)
+![Delete - hasil di Home](screenshots/08-delete-hasil-home.png)
