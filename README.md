@@ -12,7 +12,8 @@
 
 
 ## Read
-![Read - daftar siswa](screenshots/03-read-home.png)
+![Read - daftar siswa] <img width="1080" height="2160" alt="Screenshot_20261204_194830" src="https://github.com/user-attachments/assets/96acf36c-6529-41eb-a133-e51cb543ca53" />
+
 ![Read - detail siswa](screenshots/04-read-detail.png)
 
 ## Update
