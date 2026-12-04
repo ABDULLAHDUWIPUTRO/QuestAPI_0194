@@ -30,4 +30,5 @@
 ## Delete
 ![Delete - dialog konfirmasi] <img width="1080" height="2160" alt="Screenshot_20261204_195156" src="https://github.com/user-attachments/assets/8c4ac2a2-eebb-4722-8840-0747cec672b2"/>
 
-![Delete - hasil di Home](screenshots/08-delete-hasil-home.png)
+![Delete - hasil di Home] <img width="1080" height="2160" alt="Screenshot_20261204_195206" src="https://github.com/user-attachments/assets/1b879002-9235-4ba0-8d26-340ffda349fe" />
+
