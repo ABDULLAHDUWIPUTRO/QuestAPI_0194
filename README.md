@@ -1,3 +1,4 @@
+<img width="1080" height="2160" alt="Screenshot_20261204_195156" src="https://github.com/user-attachments/assets/304fccf9-8e95-4b11-b690-299870bf157b" />
 <img width="1080" height="2160" alt="Screenshot_20261204_195046" src="https://github.com/user-attachments/assets/d73b46a0-ef58-4905-9541-9d7f4e531912" />
 <img width="1080" height="2160" alt="Screenshot_20261204_195046" src="https://github.com/user-attachments/assets/54c7364c-8442-483e-8f01-72aeda939b72" />
 <img width="1080" height="2160" alt="Screenshot_20261204_194951" src="https://github.com/user-attachments/assets/9b04c673-c11f-40c1-a696-a5d70ad9400b" />
@@ -27,5 +28,6 @@
 
 
 ## Delete
-![Delete - dialog konfirmasi](screenshots/07-delete-dialog.png)
+![Delete - dialog konfirmasi] <img width="1080" height="2160" alt="Screenshot_20261204_195156" src="https://github.com/user-attachments/assets/8c4ac2a2-eebb-4722-8840-0747cec672b2"/>
+
 ![Delete - hasil di Home](screenshots/08-delete-hasil-home.png)
