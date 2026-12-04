@@ -7,9 +7,9 @@
 # Pertemuan 12
 
 ## Create
-![Create - form terisi](<img width="1080" height="2160" alt="Screenshot_20261204_194751" src="https://github.com/user-attachments/assets/1443c9f5-601f-4394-89b3-2b7377158cf2" />
-)
-![Create - hasil di Home](screenshots/02-create-hasil-home.png)
+![Create - form terisi] <img width="1080" height="2160" alt="Screenshot_20261204_194751" src="https://github.com/user-attachments/assets/1443c9f5-601f-4394-89b3-2b7377158cf2"/>
+![Create - hasil di Home] <img width="1080" height="2160" alt="Screenshot_20261204_194830" src="https://github.com/user-attachments/assets/21ab7107-8828-467f-b54d-13776b610007" />
+
 
 ## Read
 ![Read - daftar siswa](screenshots/03-read-home.png)
